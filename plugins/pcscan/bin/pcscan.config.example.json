@@ -1,0 +1,12 @@
+{
+  "_comment": "Copier en pcscan.config.json et adapter. Aucune valeur n'est obligatoire.",
+  "roots": [
+    "E:\\",
+    "C:\\Users\\moi\\Desktop"
+  ],
+  "exclude": [
+    "Photos",
+    "Videos",
+    "Downloads"
+  ]
+}

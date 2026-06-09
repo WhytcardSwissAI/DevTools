@@ -1,0 +1,13 @@
+{
+  "name": "pcscan",
+  "version": "1.0.0",
+  "description": "Inventaire et recherche des projets d'un PC : stacks, signaux, doublons, index JSON / rapport / CSV / arbre. Générique, zéro hardcode.",
+  "author": {
+    "name": "WhytCard",
+    "email": "jerome@whytcard.ch"
+  },
+  "homepage": "https://github.com/WhytcardSwissAI/DevTools",
+  "repository": "https://github.com/WhytcardSwissAI/DevTools",
+  "license": "MIT",
+  "keywords": ["scanner", "inventory", "projects", "stack-detection", "dedup", "cli"]
+}

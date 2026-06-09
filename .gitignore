@@ -1,0 +1,22 @@
+# Sorties d'outils
+out/
+out-*/
+*.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Config locale (spécifique à un PC — ne pas versionner)
+pcscan.config.json
+rules.local.json

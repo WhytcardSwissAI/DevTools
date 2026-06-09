@@ -1,0 +1,30 @@
+{
+  "$schema": "./docs/registry.schema.json",
+  "name": "whytcard-devtools",
+  "version": "0.1.0",
+  "description": "Catalogue machine-lisible des outils de dev. Sert au chargement automatique (Claude Code marketplace + CLI bootstrap).",
+  "tools": [
+    {
+      "name": "pcscan",
+      "category": "discovery",
+      "description": "Inventaire et recherche des projets d'un PC : stacks, signaux, doublons, index JSON / rapport / CSV / arbre.",
+      "runtime": "python3",
+      "entry": "plugins/pcscan/bin/pcscan.py",
+      "command": "/pcscan",
+      "args_hint": "scan --roots <dir>... --out <dir>",
+      "hardcode_free": true,
+      "config": "plugins/pcscan/bin/pcscan.config.example.json"
+    },
+    {
+      "name": "harvest",
+      "category": "discovery",
+      "description": "Récolte les outils de dev depuis un index pcscan vers un hub structuré, sans artefacts de build.",
+      "runtime": "python3",
+      "entry": "plugins/copy-devtools/bin/harvest.py",
+      "command": "/harvest",
+      "args_hint": "--index <index.json> --dest <dir> [--config rules.json] [--dry-run]",
+      "hardcode_free": true,
+      "config": null
+    }
+  ]
+}

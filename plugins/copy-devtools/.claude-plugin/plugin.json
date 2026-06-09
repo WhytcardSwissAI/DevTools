@@ -1,0 +1,13 @@
+{
+  "name": "harvest",
+  "version": "1.0.0",
+  "description": "Récolte les outils de dev depuis un index pcscan vers un hub structuré, sans artefacts de build. Classification config-driven, zéro hardcode.",
+  "author": {
+    "name": "WhytCard",
+    "email": "jerome@whytcard.ch"
+  },
+  "homepage": "https://github.com/WhytcardSwissAI/DevTools",
+  "repository": "https://github.com/WhytcardSwissAI/DevTools",
+  "license": "MIT",
+  "keywords": ["harvest", "devtools", "mcp", "plugins", "extensions", "cli"]
+}
